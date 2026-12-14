@@ -3,7 +3,7 @@
 **`Engenheiro de Produção Mecânica`**
 **`Analista de Sistemas`**
 
-Me chamo Rovane Pereira Picinini, nasci em 1991 e sou natural do Rio Grande do Sul. Atualmente, estou cursando o terceiro semestre de Análise e Desenvolvimento de Sistemas na Universidade Estácio de Sá. Atuo como especialista de ensino no SENAI na área de Eletromecânica, mais informações sobre minhas área de atuação pode acessar meu perfil no "[Linkedin](linkedin.com/in/rovane-picinini-147252323)"
+Me chamo Rovane Pereira Picinini, nasci em 1991 e sou natural do Rio Grande do Sul. Atualmente, estou cursando o terceiro semestre de Análise e Desenvolvimento de Sistemas na Universidade Estácio de Sá. Atuo como especialista de ensino no SENAI na área de Eletromecânica, mais informações sobre minhas áreas de atuação pode acessar meu perfil no "[Linkedin](linkedin.com/in/rovane-picinini-147252323)"
 
 
 ### 🤖 Linguagens e Tecnologias
